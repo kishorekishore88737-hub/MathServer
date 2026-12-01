@@ -32,7 +32,7 @@ Create a HTML file to implement form based input and output.
 Publish the website in the given URL.
 
 ## PROGRAM :
-'''
+```
 math.html
 <!DOCTYPE html>
 <html>
@@ -94,7 +94,7 @@ h1 {
 </div>
 </body>
 </html>
-'''
+```
 
 ## SERVER SIDE PROCESSING:
 ![alt text](<Screenshot 2026-12-01 144720.png>)
